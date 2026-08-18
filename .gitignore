@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# 测试/诊断临时目录与截图
+_test_state/
+_diag_state/
+_diag_*.bmp
+_diag_*.png
+
+# 编辑器
+.idea/
+.vscode/
+*.swp
